@@ -1,4 +1,3 @@
-# Deploy via Terminal
 Deploying lat through a terminal is made easy.
 
 # Prerequisites
