@@ -1,0 +1,1 @@
+Please read the copyright, and usage warnings found on the official LAT website before continuing. For the sake of both sides, please just deploy and don't try being cool and publishing as yourself; or else issues may arise
